@@ -18,3 +18,4 @@ python-dateutil==2.9.0.post0
 pywin32-ctypes==0.2.3
 setuptools==78.1.0
 six==1.17.0
+typing-extensions==4.15.0

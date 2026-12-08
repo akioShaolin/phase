@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DISTRIBUTIONS = (
     "matplotlib", "numpy", "pillow", "contourpy", "cycler", "fonttools",
     "kiwisolver", "packaging", "pyparsing", "python-dateutil", "six",
-    "pyinstaller", "certifi", "charset-normalizer", "setuptools",
+    "pyinstaller", "certifi", "charset-normalizer", "setuptools", "typing-extensions",
 )
 
 
