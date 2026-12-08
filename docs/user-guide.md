@@ -1,0 +1,9 @@
+# User guide
+
+1. In **Rede elétrica**, enter the line-to-line RMS voltage or select a nominal pair, shown as phase–neutral / phase–phase. The application computes phase–neutral voltage from the line value. Both decimal points and commas are accepted without thousands separators.
+2. Choose **Adicionar**. Enter a name, connection, and signed active power in W or kW. Choose **P–Q** for signed var or kvar, or **P–FP** for power-factor magnitude and reactive absorption/supply. For balanced A–B–C equipment, use total device power.
+3. Choose **Confirmar** to apply the entry. Select a row to inspect its per-conductor contributions and PF magnitude. Double-click, press Enter in the table, or choose **Editar** to edit. Choose **Duplicar** to open a populated new entry. Choose **Remover** and confirm to delete.
+4. Read the resultant phase and neutral currents in amperes RMS and degrees relative to phase A. The power panel displays signed net P and Q, magnitude of net complex power, and the signed ratio. A zero net balance can coexist with substantial individual or resultant currents.
+5. Use **Polar** or **Cartesiano** to switch diagrams. Positive angles run counterclockwise from phase A on the right. Dashed red phase-voltage references are normalized to the plot scale for direction. The legend lists current magnitudes and angles. The toolbar provides navigation and plot export. Use **Autoescala** to recover an overview after zooming.
+
+Invalid voltage clears computed results until the field becomes valid. When voltage changes, device powers remain constant. The application models the net fundamental-current exchange at one common bus. For neutral currents in installations with nonlinear loads, harmonic currents can materially affect measured RMS values. See the [model and limitations](mathematical-model.md).

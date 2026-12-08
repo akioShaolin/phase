@@ -1,0 +1,20 @@
+# Tested Windows x64 build environment, Python 3.13.
+altgraph==0.17.4
+certifi==2025.4.26
+charset-normalizer==3.4.2
+contourpy==1.3.1
+cycler==0.12.1
+fonttools==4.56.0
+kiwisolver==1.4.8
+matplotlib==3.10.1
+numpy==2.2.4
+packaging==24.2
+pefile==2023.2.7
+pillow==11.1.0
+pyinstaller==6.12.0
+pyinstaller-hooks-contrib==2025.2
+pyparsing==3.2.2
+python-dateutil==2.9.0.post0
+pywin32-ctypes==0.2.3
+setuptools==78.1.0
+six==1.17.0

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phasor-calculator"
+dynamic = ["version"]
+description = "Fundamental-frequency three-phase current calculator"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Pedro Akio Sakuma"}]
+dependencies = ["matplotlib>=3.10.1,<4"]
+
+[project.urls]
+Repository = "https://github.com/akioShaolin/phase"
+
+[project.gui-scripts]
+phasor-calculator = "phasor_calculator.app:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "phasor_calculator.__version__"}
+
+[tool.setuptools.package-data]
+phasor_calculator = ["assets/icon.ico", "assets/icon.png"]

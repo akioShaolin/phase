@@ -1,25 +1,16 @@
-# Python
+/obsolete/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Ambientes virtuais
+*.py[cod]
+*.egg-info/
+.venv/
 venv/
-.env/
-
-# Build / executável
+.env
 build/
 dist/
-*.spec
-
-# Logs
+*.exe
 *.log
-
-# Sistema
-.DS_Store
-Thumbs.db
-
-# IDEs
+.pytest_cache/
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
